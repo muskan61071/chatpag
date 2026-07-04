@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<div class="login-box">
+
+<h2>Welcome</h2>
+
+<p>Enter your PIN to continue</p>
+
+<input
+type="password"
+maxlength="4"
+id="pin"
+placeholder="••••">
+
+<button onclick="login()">Unlock</button>
+
+<p id="error"></p>
+
+</div>
+
+<script>
+
+const PASSWORD="1234";
+
+function login(){
+
+const pin=document.getElementById("pin").value;
+
+if(pin===PASSWORD){
+
+window.location.href="chat.html";
+
+}else{
+
+document.getElementById("error").innerHTML="❌ Wrong PIN";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

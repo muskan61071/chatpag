@@ -1,0 +1,320 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#0b141a;
+height:100vh;
+overflow:hidden;
+}
+
+/* ---------- PIN PAGE ---------- */
+
+.login-page{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.login-box{
+width:330px;
+background:#202c33;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+.login-box h2{
+color:white;
+margin-bottom:15px;
+}
+
+.login-box p{
+color:#cfd8dc;
+margin-bottom:15px;
+}
+
+.login-box input{
+width:100%;
+padding:14px;
+font-size:18px;
+border:none;
+outline:none;
+border-radius:8px;
+background:#2a3942;
+color:white;
+text-align:center;
+letter-spacing:6px;
+margin-bottom:15px;
+}
+
+.login-box button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:8px;
+background:#25D366;
+font-size:18px;
+color:white;
+cursor:pointer;
+}
+
+#error{
+margin-top:10px;
+color:#ff5252;
+}
+
+/* ---------- CHAT ---------- */
+
+.chat{
+height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+/* Header */
+
+.header{
+height:65px;
+background:#202c33;
+display:flex;
+align-items:center;
+padding:10px;
+color:white;
+}
+
+.profile{
+width:45px;
+height:45px;
+border-radius:50%;
+margin-right:10px;
+}
+
+.user{
+flex:1;
+}
+
+.user h3{
+font-size:18px;
+}
+
+.user span{
+font-size:12px;
+color:#b6c2c9;
+}
+
+.menu{
+font-size:28px;
+cursor:pointer;
+padding:10px;
+}
+
+/* Chat Area */
+
+.chatBox{
+flex:1;
+overflow-y:auto;
+padding:15px;
+display:flex;
+flex-direction:column;
+background:#0b141a;
+}
+
+/* Bottom */
+
+.bottomBar{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:70px;
+background:#202c33;
+display:flex;
+align-items:center;
+padding:10px;
+gap:10px;
+z-index:100;
+}
+
+.chatBox{
+flex:1;
+overflow-y:auto;
+padding:15px;
+padding-bottom:90px;
+display:flex;
+flex-direction:column;
+background:#0b141a;
+}
+
+.bottomBar input{
+flex:1;
+padding:12px;
+border:none;
+outline:none;
+border-radius:30px;
+background:#2a3942;
+color:white;
+font-size:16px;
+}
+
+.bottomBar button{
+width:45px;
+height:45px;
+border:none;
+border-radius:50%;
+background:#25D366;
+color:white;
+font-size:20px;
+cursor:pointer;
+transition:.2s;
+}
+
+.bottomBar button:hover{
+transform:scale(1.05);
+}
+/* Message Bubbles */
+
+.message{
+    max-width:75%;
+    padding:10px 14px;
+    margin:6px 0;
+    border-radius:12px;
+    color:white;
+    word-wrap:break-word;
+}
+
+.sent{
+    align-self:flex-end;
+    background:#005c4b;
+    border-bottom-right-radius:4px;
+}
+
+.received{
+    align-self:flex-start;
+    background:#202c33;
+    border-bottom-left-radius:4px;
+}
+
+.time{
+    display:block;
+    text-align:right;
+    margin-top:5px;
+    font-size:10px;
+    color:#cfd8dc;
+}
+.messageMenu{
+position:fixed;
+position:fixed;
+display:none;
+background:#202c33;
+border-radius:12px;
+display:none;
+overflow:hidden;
+width:220px;
+box-shadow:0 0 15px rgba(0,0,0,.4);
+z-index:999;
+}
+
+.messageMenu div{
+padding:15px;
+color:white;
+cursor:pointer;
+border-bottom:1px solid #2f3b43;
+}
+
+.messageMenu div:hover{
+background:#2a3942;
+}
+
+.chatImage{
+    max-width:220px;
+    border-radius:12px;
+    margin-top:5px;
+    cursor:pointer;
+}
+.emojiPicker{
+position:absolute;
+bottom:80px;
+left:10px;
+width:300px;
+height:160px;
+overflow:auto;
+background:#202c33;
+border-radius:12px;
+padding:10px;
+display:none;
+font-size:22px;
+line-height:40px;
+z-index:999;
+}
+
+.emojiPicker span{
+cursor:pointer;
+}
+
+.chatImage{
+max-width:220px;
+border-radius:12px;
+margin-top:5px;
+}
+@media (max-width:768px){
+
+.header{
+height:60px;
+padding:8px;
+}
+
+.profile{
+width:40px;
+height:40px;
+}
+
+.user h3{
+font-size:16px;
+}
+
+.bottomBar{
+height:65px;
+padding:8px;
+gap:6px;
+}
+
+.bottomBar button{
+width:42px;
+height:42px;
+font-size:18px;
+}
+
+.bottomBar input{
+font-size:15px;
+padding:10px;
+}
+
+.message{
+max-width:85%;
+font-size:15px;
+}
+
+.messageMenu{
+width:190px;
+}
+
+.emojiPicker{
+width:95%;
+left:2.5%;
+height:180px;
+}
+
+.chatImage{
+max-width:180px;
+}
+
+}
+.starred{
+    border:2px solid gold;
+}

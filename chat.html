@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="chat">
+
+<!-- HEADER -->
+<div class="header">
+    <img src="https://i.pravatar.cc/100" class="profile">
+    <div class="user">
+        <h3>Welcome</h3>
+        <span>Online</span>
+    </div>
+    <div class="menu" id="menuBtn">⋮</div>
+
+<div id="topMenu" class="messageMenu">
+    <div id="searchChat">🔍 Search</div>
+    <div id="clearChat">🧹 Clear Chat</div>
+    <div id="starredChats">⭐ Starred Messages</div>
+    <div id="settings">⚙️ Settings</div>
+</div>
+</div>
+<!-- CHAT BOX -->
+<div class="chatBox" id="chatBox"></div>
+
+<!-- BOTTOM BAR -->
+<div class="bottomBar">
+
+    <button id="emojiBtn">😊</button>
+
+    <input type="text" id="message" placeholder="Type a message">
+
+    <button id="imageBtn">📷</button>
+
+    <input type="file" id="imageInput" accept="image/*" hidden>
+
+    <button id="sendBtn">➤</button>
+
+</div>
+
+<!-- EMOJI PICKER -->
+<div id="emojiPicker" class="emojiPicker">
+😀 😁 😂 🤣 😃 😄 😅 😆 😉 😊 😍 😘 😎 🤗 🤔 😭 😡 ❤️ 👍 🙏 🎉 🔥 😜 🤪 😋 🥰
+</div>
+
+<!-- MESSAGE MENU -->
+<div id="messageMenu" class="messageMenu">
+<div id="editMsg">✏️ Edit</div>
+<div id="copyMsg">📋 Copy</div>
+<div id="starMsg">⭐ Star</div>
+<div id="deleteMsg">🗑 Delete</div>
+<div id="cancelMenu">❌ Cancel</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
